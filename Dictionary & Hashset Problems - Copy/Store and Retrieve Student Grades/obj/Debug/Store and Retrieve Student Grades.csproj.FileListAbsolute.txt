@@ -1,0 +1,7 @@
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\bin\Debug\Store and Retrieve Student Grades.exe.config
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\bin\Debug\Store and Retrieve Student Grades.exe
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\bin\Debug\Store and Retrieve Student Grades.pdb
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\obj\Debug\Store and Retrieve Student Grades.csproj.AssemblyReference.cache
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\obj\Debug\Store and Retrieve Student Grades.csproj.CoreCompileInputs.cache
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\obj\Debug\Store and Retrieve Student Grades.exe
+D:\Programming\ALL About DSA\Course22&23ProgrammingAdvicesCodes\Course 23 AND leetcode\Store and Retrieve Student Grades\obj\Debug\Store and Retrieve Student Grades.pdb
